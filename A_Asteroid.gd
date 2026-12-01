@@ -9,6 +9,7 @@ var On_Dmg_Tkn_Signal: Signal
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _ready() -> void:
 	body_entered.connect(damage_ship)
+	linear_velocity=Vector2.UP.rotated(randf_range(-1, 1)*2*PI)*500
 	pass
 	
 func damage_ship(other : RigidBody2D) -> void:

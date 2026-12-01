@@ -7,6 +7,8 @@
 [ext_resource type="PackedScene" uid="uid://5uurqccfsop3" path="res://Bullet.tscn" id="4_lgr22"]
 [ext_resource type="Script" uid="uid://24d7b5p0o2me" path="res://Hard_Asteroid.gd" id="5_fos0i"]
 [ext_resource type="PackedScene" uid="uid://h7a0h3c6qj6n" path="res://Power-ups/Power-up.tscn" id="7_trn2v"]
+[ext_resource type="Script" uid="uid://bs23ycv624b8c" path="res://ExplosionPowerup.gd" id="8_trn2v"]
+[ext_resource type="PackedScene" uid="uid://qgqsi5l46i6m" path="res://AsteroidSpawner.tscn" id="9_03owx"]
 
 [node name="Main" type="Node2D" unique_id=891255995]
 script = ExtResource("1_glv2v")
@@ -28,7 +30,7 @@ offset_bottom = 81.0
 placeholder_text = "Lives: P"
 
 [node name="Ship" parent="." unique_id=469292650 instance=ExtResource("2_uu6xs")]
-position = Vector2(585, 415)
+position = Vector2(585, 416)
 bullet = ExtResource("4_lgr22")
 
 [node name="Asteroid" parent="." unique_id=819466456 instance=ExtResource("3_r0du0")]
@@ -43,3 +45,7 @@ position = Vector2(211, 275)
 
 [node name="PowerUp" parent="." unique_id=2088772032 instance=ExtResource("7_trn2v")]
 position = Vector2(851, 407)
+script = ExtResource("8_trn2v")
+
+[node name="AsteroidSpawner" parent="." unique_id=1075721482 instance=ExtResource("9_03owx")]
+position = Vector2(155, 574)

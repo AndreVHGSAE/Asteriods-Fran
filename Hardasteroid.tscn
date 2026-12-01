@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bth3gei0xmkhp"]
+
+[ext_resource type="PackedScene" uid="uid://bwf1umabfyw4i" path="res://Asteroid.tscn" id="1_gvaqr"]
+[ext_resource type="Script" uid="uid://24d7b5p0o2me" path="res://Hard_Asteroid.gd" id="2_8k64e"]
+
+[node name="Asteroid" unique_id=819466456 instance=ExtResource("1_gvaqr")]
+script = ExtResource("2_8k64e")

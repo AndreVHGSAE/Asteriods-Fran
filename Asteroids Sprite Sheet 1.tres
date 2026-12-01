@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" format=3 uid="uid://c3w01lbma253i"]
+
+[ext_resource type="Texture2D" uid="uid://dfve7nsx15kye" path="res://Asteroids assets_20261130181827.png" id="1_0mtu8"]
+
+[resource]
+atlas = ExtResource("1_0mtu8")
+region = Rect2(0, 0, 16, 16)

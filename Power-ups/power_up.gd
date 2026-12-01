@@ -20,7 +20,7 @@ func handle_grab(other : CollisionObject2D) -> void:
 	print_debug("AAAAA")
 	activate()
 	on_grab.emit(other as Ship)
-	GameManager.me.remove_child(self)
+	queue_free()
 	pass
 
 @abstract func activate() -> void

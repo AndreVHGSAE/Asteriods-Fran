@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://qgqsi5l46i6m"]
+
+[ext_resource type="Script" uid="uid://difrr7iaere63" path="res://AsteroidSpawner.gd" id="1_sxu2w"]
+[ext_resource type="PackedScene" uid="uid://bwf1umabfyw4i" path="res://Asteroid.tscn" id="2_f6wmf"]
+[ext_resource type="PackedScene" uid="uid://bth3gei0xmkhp" path="res://Hardasteroid.tscn" id="3_hqwib"]
+[ext_resource type="PackedScene" uid="uid://h7a0h3c6qj6n" path="res://Power-ups/Power-up.tscn" id="3_kv35f"]
+
+[node name="AsteroidSpawner" type="Node2D" unique_id=1075721482]
+script = ExtResource("1_sxu2w")
+asteroids = Array[PackedScene]([ExtResource("2_f6wmf"), ExtResource("3_hqwib")])
+powerups = Array[PackedScene]([ExtResource("3_kv35f")])
