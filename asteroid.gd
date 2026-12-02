@@ -16,11 +16,6 @@ func _validate_size() -> void:
 	for child in get_children():
 		(child as Node2D).global_scale *= set_scale
 	pass # Replace with function body.
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
 	
 func on_Dmg_Tkn() -> void:
 	if size == Size.Small:

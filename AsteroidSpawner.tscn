@@ -9,3 +9,4 @@
 script = ExtResource("1_sxu2w")
 asteroids = Array[PackedScene]([ExtResource("2_f6wmf"), ExtResource("3_hqwib")])
 powerups = Array[PackedScene]([ExtResource("3_kv35f")])
+probability = 1.0
