@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://fgutobwtqae8" path="res://Ship.tscn" id="2_uu6xs"]
 [ext_resource type="PackedScene" uid="uid://5uurqccfsop3" path="res://Bullet.tscn" id="4_lgr22"]
 [ext_resource type="PackedScene" uid="uid://h7a0h3c6qj6n" path="res://Power-ups/Power-up.tscn" id="7_trn2v"]
+[ext_resource type="Texture2D" uid="uid://b6so2vjn77l1m" path="res://Asteroids background_20261130183327.png" id="8_03owx"]
 [ext_resource type="Script" uid="uid://bs23ycv624b8c" path="res://ExplosionPowerup.gd" id="8_trn2v"]
 [ext_resource type="PackedScene" uid="uid://qgqsi5l46i6m" path="res://AsteroidSpawner.tscn" id="9_03owx"]
 
@@ -37,3 +38,9 @@ script = ExtResource("8_trn2v")
 
 [node name="AsteroidSpawner" parent="." unique_id=1075721482 instance=ExtResource("9_03owx")]
 position = Vector2(155, 574)
+
+[node name="AsteroidsBackground20261130183327" type="Sprite2D" parent="." unique_id=341316300]
+z_index = -10
+position = Vector2(578.5, 329.00003)
+scale = Vector2(0.98220336, 0.7902439)
+texture = ExtResource("8_03owx")

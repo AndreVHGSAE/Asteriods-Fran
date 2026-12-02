@@ -42,41 +42,52 @@ func _physics_process(delta: float) -> void:
 		pass
 	if Input.is_action_just_pressed("Shoot"):
 		_shoot()
+	if Input.is_action_pressed("Right"):
+		angular_velocity+=3*PI*delta
+	elif Input.is_action_pressed("Left"):
+		angular_velocity-=3*PI*delta
+	else:
+		angular_velocity*=0.9
+		pass
 	#"var" se refiere a una variable
 	#Para especificar que tipo de variable es ": <tipo de variable>"
-	var direction : Vector2 = Input.get_vector("Left","Right","Up","Down").normalized()
-	linear_velocity = direction * speed
+	var direction = Vector2.UP.rotated(rotation)
+	if Input.is_action_pressed("Up"):
+		linear_velocity = direction * speed
+		pass
+	elif Input.is_action_pressed("Down"):
+		linear_velocity = -direction * speed
+		pass
+	else:
+		linear_velocity *= 0.9
+		pass
 	pass
 	
 func _take_dmg() -> void:
 	if iFrames > 0: return
-	despawn()
-	respawn_timer.start(1.5)
+	hitPoint-=1
+	respawn(get_parent())
 	if hitPoint <= 0:
 		print_debug ("Ship Destroyed")
 		queue_free() #Destroys the object
+		get_tree().reload_current_scene()
 		pass
 	
 	global_position = InitPos
-	pass
-	
-func despawn() -> void:
-	hitPoint-=1
-	get_parent().remove_child(self)
 	pass
 
 func respawn(parent : Node2D) -> void:
 	parent.add_child(self)
 	teleport(InitPos)
 	linear_velocity = Vector2.ZERO
-	iFrames = 10
+	iFrames = 100
 	pass
 	
 func _shoot() -> void:
 	var bulletObj = (bullet.instantiate() as ABullet)
 	get_parent().add_child(bulletObj)
 	bulletObj.global_position = pivot.global_position
-	bulletObj.linear_velocity = Vector2.UP * 1000
+	bulletObj.linear_velocity = Vector2.UP.rotated(rotation) * 500
 	pass
 	
 func screen_wrap():

@@ -22,8 +22,11 @@ func _process(delta: float) -> void:
 		get_parent().add_child(newAsteroid)
 		newAsteroid.global_position=global_position
 		spawnCount+=1
+		global_position=Vector2.UP.rotated(randf_range(0, 2*PI)*1000)
 		if spawnCount>=10:
-			
+			var newPowerUp=powerups.pick_random().instantiate() as APowerUp
+			get_parent().add_child(newPowerUp)
+			newPowerUp.global_position=global_position
 			spawnCount=0
 			pass
 		pass

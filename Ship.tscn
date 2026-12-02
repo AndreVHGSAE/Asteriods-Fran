@@ -13,6 +13,7 @@ lock_rotation = true
 contact_monitor = true
 max_contacts_reported = 1
 script = ExtResource("1_h40nn")
+speed = 395.0
 bullet = ExtResource("2_oam5h")
 pivot = NodePath("Pivot")
 
