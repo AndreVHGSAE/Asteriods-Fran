@@ -4,6 +4,8 @@
 
 var on_grab : Signal
 
+@onready var screen_size = get_viewport_rect().size
+
 func _init() -> void:
 	body_entered.connect(handle_grab)
 	
@@ -24,3 +26,18 @@ func handle_grab(other : CollisionObject2D) -> void:
 	pass
 
 @abstract func activate() -> void
+
+func screen_wrap():
+	if global_position.x > screen_size.x:
+		global_position.x = 1
+	if global_position.x < -1:
+		global_position.x = screen_size.x
+	if global_position.y > screen_size.y:
+		global_position.y = 1
+	if global_position.y < -1:
+		global_position.y = screen_size.y
+	pass
+	
+func _process(delta: float) -> void:
+	screen_wrap()
+	pass

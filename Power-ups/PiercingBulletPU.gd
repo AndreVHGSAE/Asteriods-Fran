@@ -9,7 +9,6 @@ func init() -> void:
 
 func activate() -> void:
 	GameManager.continious_actions.connect(replace_bullet_for_piercing)
-	GameManager.delay_action(stop,5)
 	pass
 
 func replace_bullet_for_piercing() -> void:

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://mpqdrxxhfgge"]
+
+[ext_resource type="PackedScene" uid="uid://h7a0h3c6qj6n" path="res://Power-ups/Power-up.tscn" id="1_sd1vt"]
+[ext_resource type="Script" uid="uid://bs23ycv624b8c" path="res://Power-ups/ExplosionPowerup.gd" id="2_q2fd6"]
+[ext_resource type="Texture2D" uid="uid://dq20fw0sdpriy" path="res://PowerUpExplosion.tres" id="3_hg3o4"]
+
+[node name="PowerUp" unique_id=757153062 instance=ExtResource("1_sd1vt")]
+script = ExtResource("2_q2fd6")
+
+[node name="Sprite2D" parent="." index="0" unique_id=1468999934]
+modulate = Color(1, 0, 0, 1)
+texture = ExtResource("3_hg3o4")

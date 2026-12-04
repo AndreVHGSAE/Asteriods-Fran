@@ -3,7 +3,7 @@ extends Node2D
 @export var asteroids:Array[PackedScene]
 @export var powerups:Array[PackedScene]
 var spawnTimer:float
-var spawnCooldown:float=3
+var spawnCooldown:float=4
 var spawnCount:float=0
 @export_range(0, 1, 0.01) var probability:float
 

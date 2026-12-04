@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://c3w01lbma253i" path="res://Asteroids Sprite Sheet 1.tres" id="3_oam5h"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_cjdqc"]
-radius = 9.848858
+radius = 16.0
 
 [node name="Ship" type="RigidBody2D" unique_id=469292650 node_paths=PackedStringArray("pivot")]
 gravity_scale = 0.0
@@ -19,10 +19,12 @@ pivot = NodePath("Pivot")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1321656063]
 texture_filter = 1
+position = Vector2(0, -0.9999995)
+scale = Vector2(2.25, 2.3750002)
 texture = ExtResource("3_oam5h")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1200178480]
 shape = SubResource("CircleShape2D_cjdqc")
 
 [node name="Pivot" type="Node2D" parent="." unique_id=731663790]
-position = Vector2(0, -14)
+position = Vector2(0, -24)

@@ -70,7 +70,7 @@ func _take_dmg() -> void:
 	if hitPoint <= 0:
 		print_debug ("Ship Destroyed")
 		queue_free() #Destroys the object
-		get_tree().reload_current_scene()
+		get_tree().change_scene_to_file("res://MainMenu.tscn")
 		pass
 	
 	global_position = InitPos

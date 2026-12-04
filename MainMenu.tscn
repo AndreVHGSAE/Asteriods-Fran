@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://coqoakr5iddo6"]
+
+[ext_resource type="Texture2D" uid="uid://b6so2vjn77l1m" path="res://Asteroids background_20261130183327.png" id="1_qoqlk"]
+[ext_resource type="Script" uid="uid://ejcylxakd085" path="res://StartButton.gd" id="2_h7a2f"]
+[ext_resource type="PackedScene" uid="uid://bbmuxrssyj2qx" path="res://Main.tscn" id="3_h7a2f"]
+[ext_resource type="Texture2D" uid="uid://rd3gbn4mgcbc" path="res://Shootin Asteroids QR.png" id="4_iwfq2"]
+
+[node name="MainMenu" type="Node2D" unique_id=1572099479]
+
+[node name="AsteroidsBackground20261130183327" type="Sprite2D" parent="." unique_id=597926940]
+modulate = Color(1, 0.15686275, 0.57254905, 1)
+position = Vector2(580, 310)
+texture = ExtResource("1_qoqlk")
+
+[node name="Button" type="Button" parent="." unique_id=379265398]
+modulate = Color(0, 1, 1, 1)
+offset_left = 357.0
+offset_top = 253.0
+offset_right = 791.0
+offset_bottom = 348.0
+text = "Start Game"
+script = ExtResource("2_h7a2f")
+game = ExtResource("3_h7a2f")
+
+[node name="TextEdit" type="TextEdit" parent="." unique_id=659325218]
+offset_left = 505.0
+offset_top = 13.0
+offset_right = 660.0
+offset_bottom = 91.0
+text = "Shooting Asteroids"
+
+[node name="TextEdit2" type="TextEdit" parent="." unique_id=361230252]
+offset_left = 107.0
+offset_top = 92.0
+offset_right = 262.0
+offset_bottom = 170.0
+text = "Survey!"
+
+[node name="ShootinAsteroidsQr" type="Sprite2D" parent="." unique_id=140392056]
+position = Vector2(173.00002, 304)
+scale = Vector2(0.10003972, 0.10003972)
+texture = ExtResource("4_iwfq2")

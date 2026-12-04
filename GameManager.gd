@@ -25,8 +25,3 @@ func _process(delta: float) -> void:
 # Fixed Update de Godot
 func _physics_process(delta: float) -> void:
 	pass
-
-static func delay_action(action: Callable, delay:float) -> void:
-	await me.get_tree().create_timer(delay).timeout
-	action.call()
-	pass

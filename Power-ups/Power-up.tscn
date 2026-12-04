@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://h7a0h3c6qj6n"]
 
 [ext_resource type="Script" uid="uid://vupiucikj5tu" path="res://Power-ups/PiercingBulletPU.gd" id="1_5trcy"]
-[ext_resource type="Texture2D" uid="uid://cypstmx6ff6gr" path="res://icon.svg" id="2_of0l5"]
+[ext_resource type="Texture2D" uid="uid://cmsl37kwq2iun" path="res://PowerUpPiercing.tres" id="2_5trcy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0eft3"]
 size = Vector2(127, 129)
@@ -14,7 +14,8 @@ script = ExtResource("1_5trcy")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1468999934]
 modulate = Color(1, 0.61960787, 0, 1)
-texture = ExtResource("2_of0l5")
+scale = Vector2(7.16, 7.16)
+texture = ExtResource("2_5trcy")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=336639953]
 position = Vector2(0.5, 0.5)
