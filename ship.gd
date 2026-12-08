@@ -1,6 +1,6 @@
 class_name Ship extends RigidBody2D
 #Export es para declarar variables, es el equivalente a [SerializeField]
-@export_range(5,1) var hitPoint = 3
+@export_range(5,1) var hitPoint = 7
 
 @export_range(200, 800, 15) var speed : float = 600
 #PacketScene es como GameObject

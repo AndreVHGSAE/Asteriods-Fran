@@ -17,7 +17,9 @@ func _process(delta: float) -> void:
 	spawnTimer-=delta
 	if spawnTimer <= 0:
 		spawnTimer=spawnCooldown
-		spawnCooldown-=0.01
+		if spawnCooldown>=0.75:
+			spawnCooldown-=0.075
+			pass
 		var newAsteroid=asteroids.pick_random().instantiate() as A_Asteroid
 		get_parent().add_child(newAsteroid)
 		newAsteroid.global_position=global_position
